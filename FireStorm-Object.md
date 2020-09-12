@@ -23,3 +23,34 @@ void ignite(unsigned int port);
 ```
 
 where `port` is the TCP port to listen for requests on (we recommend using 5000).
+
+## Custom error pages
+
+All custom error page handlers must be a valid `ErrorFn` where `ErrorFn` is defined as
+
+```cpp
+using ErrorFn = Response (*)();
+```
+
+For an example the default 404 handler is as follows
+
+```cpp
+Response not_found_fn() { 
+  return plain("Not Found", HTTP_STATUS_NOT_FOUND);
+}
+```
+
+Custom error pages can be registered by passing a `ErrorFn` to the corresponding `FireStorm` method.
+
+All the possible methods are
+
+```cpp
+FireStorm bad_request(ErrorFn fn);
+FireStorm unauthorized(ErrorFn fn);
+FireStorm forbidden(ErrorFn fn);
+FireStorm not_found(ErrorFn fn);
+FireStorm method_not_allowed(ErrorFn fn);
+FireStorm internal_server_error(ErrorFn fn);
+FireStorm not_implemented(ErrorFn fn);
+FireStorm service_unavailable(ErrorFn fn);
+```
