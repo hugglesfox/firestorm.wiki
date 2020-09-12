@@ -23,15 +23,28 @@ The important bits here are the `middlewares()` and `route()` methods.
 
 ## Registering middlewares
 
-Middlewares for a route are not only defined in the route but in order to not break the C++ static typing system must also be called by from inside the route hence why middlewares are defined using the a `middlewares()` method. The signature for the method is as follows
+[Middlewares](https://github.com/hugglesfox/firestorm/wiki/Middlewares) for a route are not only defined in the route but in order to not break the C++ static typing system must also be called by from inside the route hence why middlewares are defined using the a `middlewares()` method. The signature for the method is as follows
 
 ```cpp
 Outcome middlewares();
 ```
 
-The `Outcome` varient which is returned is the collective outcome of all the middlewares. This means that if any of the middleware for that route were to fail then `middlewares()` would return an `Outcome::Failure`. The `MiddleWares` object is designed to simplify this process. 
+The `Outcome` varient which is returned is the collective outcome of all the middlewares. This means that if any of the middleware for that route were to fail then `middlewares()` would return an `Outcome::Failure`.
 
 If the `middlewares()` method is not defined then the default is to always return `Outcome::Success`.
+
+## The `MiddleWares<R>` object
+
+Not to be confused with `MiddleWare<R>`, `MiddleWares<R>` is a helper object designed to simplify the process mentioned above by providing some methods to automate middleware registration. The `add()` method adds a middleware to be handled and the `outcome()` method returns a single outcome for all the middlewares where if any of the added middleware returned an `Outcome::Failure` then `outcome()` will return an `Outcome::Failure`. An example of using `MiddleWares<R>` is as follows
+
+```cpp
+MiddleWares<UserDefinedRoute>()
+  .add(new Router<UserDefinedRoute(HTTP_GET_METHOD, {"/"}))
+  .add(new UserDefinedMiddleWare<UserDefinedRoute>()
+  .outcome(*this)
+```
+
+You'll notice that `outcome()` takes a pointer to the current object (`*this`), this is how the current route is passed through to the middleware so that it can be modified before returning a response.
 
 ## Returning a response
 
