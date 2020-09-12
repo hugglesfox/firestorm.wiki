@@ -57,3 +57,13 @@ Cookie c = Cookie("user", "admin");
 // Send the cookie it to the client, the response type is irrelevent 
 plain("User created", HTTP_STATUS_CREATED).add_cookie(c);
 ```
+
+## Throwing errors
+
+If a HTTP 4xx or 5xx status code is thrown any stage during a middleware or route, the corresponding error page will be immediately returned to the client. For an example
+
+```cpp
+throw HTTP_STATUS_UNAUTHORIZED;
+```
+
+will result the unauthorized error handler being used to handle that request.
