@@ -6,6 +6,7 @@ Welcome to the FireStorm wiki!
 - [Routes](https://github.com/hugglesfox/firestorm/wiki/Routes)
 - [Responses](https://github.com/hugglesfox/firestorm/wiki/Responses)
 - [The FireStorm Object](https://github.com/hugglesfox/firestorm/wiki/FireStorm-Object)
+- [Request headers and cookies](https://github.com/hugglesfox/firestorm/wiki/Request-headers-and-cookies)
 
 ## Built in middlewares
 
