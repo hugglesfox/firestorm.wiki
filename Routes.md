@@ -41,6 +41,6 @@ If all the middlewares have returned `Outcome::Success` then the `response()` me
 Response response();
 ```
 
-The returned `Response` will be sent to the client.
+The returned `Response` will be sent to the client (see [Responses](https://github.com/hugglesfox/firestorm/wiki/Responses) for more information on creating responses)
 
 If the `response()` method is not defined then the default is to return a `500 Internal Server Error`.
