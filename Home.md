@@ -10,3 +10,8 @@ Welcome to the FireStorm wiki!
 ## Built in middlewares
 
 - [Router](https://github.com/hugglesfox/firestorm/wiki/Router)
+
+## Examples
+
+- [Hello World] (https://github.com/hugglesfox/firestorm/blob/master/examples/hello.cpp) A basic hello world.
+- [Todo](https://github.com/hugglesfox/firestorm/blob/master/examples/todo.cpp) A basic todo task REST API.
