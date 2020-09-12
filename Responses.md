@@ -35,6 +35,30 @@ Creates a JSON response from a SplashKit [`json` type](https://www.splashkit.io/
 Response json_data(json data, http_status_code status);
 ```
 
+### HTML
+
+Basic HTML templating is available using the `html()` function. 
+
+```cpp
+Response html(string filename, HtmlVars vars, http_status_code status);
+```
+
+HTML template variables take the form of an identifier wrapped in curly braces and are replaced by the value which has the same name as the template variable in the `vars` hashmap. For an example
+
+```html
+<h1>Hello {name}</h1>
+```
+```cpp
+return html("hello.html", {{"name", "Hayley"}}, HTTP_STATUS_OK);
+```
+would become
+
+```html
+<h1>Hello Hayley</h1>
+```
+
+If a HTML template does not have a matching key in the `vars` hashmap then it will be ignored.
+
 ## Redirects
 
 The `303 See Other` redirects can be created using the `redirect()` function.
