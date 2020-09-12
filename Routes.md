@@ -46,6 +46,8 @@ MiddleWares<UserDefinedRoute>()
 
 You'll notice that `outcome()` takes a pointer to the current object (`*this`), this is how the current route is passed through to the middleware so that it can be modified before returning a response.
 
+**Note:** Middlewares will be executed in the order they are specified, therefore it's always a good idea to put a router first to avoid situations where a middleware is throwing an error for all routes executed after the current one (remember routes are executed in the order they are registed). 
+
 ## Returning a response
 
 If all the middlewares have returned `Outcome::Success` then the `response()` method is called for that route. The response method's signature is as follows
