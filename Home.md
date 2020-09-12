@@ -7,7 +7,7 @@ Welcome to the FireStorm wiki!
 - [Responses](https://github.com/hugglesfox/firestorm/wiki/Responses)
 - [The FireStorm Object](https://github.com/hugglesfox/firestorm/wiki/FireStorm-Object)
 - [Request headers and cookies](https://github.com/hugglesfox/firestorm/wiki/Request-headers-and-cookies)
-- [Static files] (https://github.com/hugglesfox/firestorm/wiki/Static-files)
+- [Static files](https://github.com/hugglesfox/firestorm/wiki/Static-files)
 
 ## Built in middlewares
 
