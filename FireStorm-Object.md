@@ -5,7 +5,8 @@ int main() {
   FireStorm()
     .add_route(new UserDefinedRoute())
     .add_route(new AnotherUserDefinedRoute())
-    .ignite(5000);
+    .log_level(Warning)  // Optional
+    .ignite();
   return 0;
 }
 ```
@@ -13,6 +14,10 @@ int main() {
 ## Registering routes
 
 Routes can be registered using the `add_route()` method (see above for an example). The order in which the routes are added is preserved meaning that they will be executed in the same order when the server receives a request.
+
+## Setting the log level
+
+The logging level can be set using the `log_level()` method by passing it a `LogLevel` variant. The default log level is `Debug`. 
 
 ## Running the web server
 
