@@ -1,4 +1,4 @@
-The Router just a [middleware](https://github.com/hugglesfox/firestorm/wiki/Middlewares) which is built into FireStorm. Therefore should be added to a route using the [`MiddleWares<R>`](https://github.com/hugglesfox/firestorm/wiki/Routes#the-middlewaresr-object) object.
+The Router [middleware](https://github.com/hugglesfox/firestorm/wiki/Middlewares) allows for simple request routing in order to chose which [route](https://github.com/hugglesfox/firestorm/wiki/Routes) should respond to a request based on it's uri.
 
 The signature of the `Router<R>` constructor is as follows
 
@@ -6,15 +6,17 @@ The signature of the `Router<R>` constructor is as follows
 Router(http_method method, vector<string> uris);
 ```
 
-Where `method` is the HTTP method to match for the route and `uris` is vector of strings specifying the uris to match. An example usage of this would be
+Where `method` is the HTTP method to match for the route and `uris` is vector of strings specifying the uris to match. Uris is a vector to allow for multiple uris to be responded to by the same route. An example usage of this would be
 
 ```cpp
 Outcome middlewares() {
   return MiddleWares<UserDefinedRoute>()
-      .add(new Router<UserDefinedRoute>(HTTP_POST_METHOD, {"/"}))
+      .add(new Router<UserDefinedRoute>(HTTP_GET_METHOD, {"/", "/home"}))
       .outcome(*this)
 }
 ```
+
+where a `GET` request to either `/` or `/home` will be responded to by the `UserDefinedRoute` route
 
 ## Variable path segments
 
