@@ -19,10 +19,10 @@ Routes can be registered using the `add_route()` method (see above for an exampl
 The `ignite()` method can be used to start the web server. The `ignite()` method has the following signature
 
 ```cpp
-void ignite(unsigned int port);
+void ignite(unsigned int port=5000, string host="localhost");
 ```
 
-where `port` is the TCP port to listen for requests on (we recommend using 5000).
+where `port` is the TCP port to listen for requests on and `host` specifies what host to listen to.
 
 ## Custom error pages
 
