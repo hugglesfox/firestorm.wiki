@@ -16,5 +16,5 @@ Welcome to the FireStorm wiki!
 ## Examples
 
 - [Hello World](https://github.com/hugglesfox/firestorm/blob/master/examples/hello.cpp) A basic hello world.
-- [Todo](https://github.com/hugglesfox/firestorm/blob/master/examples/todo.cpp) A basic todo task REST API.
+- [Todo](https://github.com/hugglesfox/firestorm/tree/master/examples/todo) A basic todo task REST API.
 - [HTML](https://github.com/hugglesfox/firestorm/tree/master/examples/html) A hello world HTML templating example.
