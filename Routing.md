@@ -1,4 +1,4 @@
-The Router [middleware](https://github.com/hugglesfox/firestorm/wiki/Middlewares) allows for simple request routing in order to chose which [route](https://github.com/hugglesfox/firestorm/wiki/Routes) should respond to a request based on it's uri.
+The `Router<R>` [middleware](https://github.com/hugglesfox/firestorm/wiki/Middlewares) allows for simple request routing in order to chose which [route](https://github.com/hugglesfox/firestorm/wiki/Routes) should respond to a request based on it's uri.
 
 The signature of the `Router<R>` constructor is as follows
 
