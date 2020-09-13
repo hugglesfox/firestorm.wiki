@@ -11,7 +11,7 @@ Welcome to the FireStorm wiki!
 
 ## Built in middlewares
 
-- [Routing](https://github.com/hugglesfox/firestorm/wiki/Router)
+- [Routing](https://github.com/hugglesfox/firestorm/wiki/Routing)
 - [Form parsing](https://github.com/hugglesfox/firestorm/wiki/Form-parsing)
 
 ## Examples
