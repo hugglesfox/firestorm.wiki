@@ -19,3 +19,4 @@ Welcome to the FireStorm wiki!
 - [Hello World](https://github.com/hugglesfox/firestorm/blob/master/examples/hello.cpp) A basic hello world.
 - [Todo](https://github.com/hugglesfox/firestorm/tree/master/examples/todo) A basic todo task REST API.
 - [HTML](https://github.com/hugglesfox/firestorm/tree/master/examples/html) A hello world HTML templating example.
+- [FizzBuzz](https://github.com/hugglesfox/firestorm/blob/master/examples/fizzbuzz.cpp) A FizzBuzz example which uses requests to increment a counter.
