@@ -11,6 +11,8 @@ struct Response {
 
 ## Creating a response
 
+There are multiple functions to automate response creation.
+
 ### Status code
 
 Creates a response from a SplashKit [HTTP status code](https://www.splashkit.io/api/types/#http-status-code).
