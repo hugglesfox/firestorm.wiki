@@ -16,6 +16,8 @@ Welcome to the FireStorm wiki!
 
 ## Examples
 
+**Note:** Examples are always written such that they have the work with the master branch and may use features which are not in the current release.
+
 - [Hello World](https://github.com/hugglesfox/firestorm/blob/master/examples/hello.cpp) A basic hello world.
 - [Todo](https://github.com/hugglesfox/firestorm/tree/master/examples/todo) A basic todo task REST API.
 - [HTML](https://github.com/hugglesfox/firestorm/tree/master/examples/html) A hello world HTML templating example.
