@@ -24,7 +24,7 @@ Response status(http_status_code status);
 Creates a plain text response. 
 
 ```cpp
-Response plain(string text, http_status_code status);
+Response plain(string text, http_status_code status = HTTP_STATUS_OK);
 ```
 
 ### JSON
@@ -32,7 +32,7 @@ Response plain(string text, http_status_code status);
 Creates a JSON response from a SplashKit [`json` type](https://www.splashkit.io/api/json/#json).
 
 ```cpp
-Response json_data(json data, http_status_code status);
+Response json_data(json data, http_status_code status = HTTP_STATUS_OK);
 ```
 
 ### HTML
@@ -40,7 +40,7 @@ Response json_data(json data, http_status_code status);
 Basic HTML templating is available using the `html()` function. 
 
 ```cpp
-Response html(string filename, HtmlVars vars, http_status_code status);
+Response html(string filename, HtmlVars vars, http_status_code status = HTTP_STATUS_OK);
 ```
 
 HTML template variables take the form of an identifier wrapped in curly braces and are replaced by the value which has the same name as the template variable in the `vars` hashmap. For an example
@@ -49,7 +49,7 @@ HTML template variables take the form of an identifier wrapped in curly braces a
 <h1>Hello {name}</h1>
 ```
 ```cpp
-return html("hello.html", {{"name", "Hayley"}}, HTTP_STATUS_OK);
+return html("hello.html", {{"name", "Hayley"}});
 ```
 would become
 
