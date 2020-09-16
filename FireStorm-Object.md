@@ -27,7 +27,7 @@ The `ignite()` method can be used to start the web server. The `ignite()` method
 void ignite(unsigned int port=5000, string host="localhost");
 ```
 
-where `port` is the TCP port to listen for requests on and `host` specifies what host to listen to.
+where `port` is the TCP port to listen for requests on and `host` specifies what host to listen on. The `host` is to ensure that the web server cannot be accidentally exposed on alternate host names although system administrators should always ensure that firewall rules are in place such that this feature is only used as a last line of defence.
 
 ## Custom error pages
 
