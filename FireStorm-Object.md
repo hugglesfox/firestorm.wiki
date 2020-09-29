@@ -6,6 +6,7 @@ int main() {
     .add_route(new UserDefinedRoute())
     .add_route(new AnotherUserDefinedRoute())
     .log_level(Warning)  // Optional
+    .error_handler(HTTP_STATUS_NOT_FOUND, custom_error_hander)  // Optional
     .ignite();
   return 0;
 }
@@ -45,17 +46,4 @@ Response not_found_fn() {
 }
 ```
 
-Custom error pages can be registered by passing a `ErrorFn` to the corresponding `FireStorm` method.
-
-All the possible methods are
-
-```cpp
-FireStorm bad_request(ErrorFn fn);
-FireStorm unauthorized(ErrorFn fn);
-FireStorm forbidden(ErrorFn fn);
-FireStorm not_found(ErrorFn fn);
-FireStorm method_not_allowed(ErrorFn fn);
-FireStorm internal_server_error(ErrorFn fn);
-FireStorm not_implemented(ErrorFn fn);
-FireStorm service_unavailable(ErrorFn fn);
-```
+Custom error pages can be registered by passing a `ErrorFn` and the corresponding `http_status_code` to the `error_handler()` method.
